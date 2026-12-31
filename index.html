@@ -98,6 +98,13 @@ a.card:hover{transform:translateY(-3px);border-color:var(--gold)}
 .ruling-document img{display:block;width:100%;height:520px;object-fit:contain}
 .ruling-document figcaption{padding:12px 4px 2px;color:var(--muted);font-size:14px}
 .ruling-summary{max-width:760px;padding:22px 24px;border-inline-start:4px solid var(--gold);background:var(--surface);font-size:19px;font-weight:700}
+.ruling-details{margin-top:22px}
+.ruling-details summary{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1px solid var(--gold);border-radius:4px;color:var(--ink);font-weight:700;cursor:pointer;list-style:none}
+.ruling-details summary::-webkit-details-marker{display:none}
+.ruling-details summary:hover{background:var(--gold-soft)}
+.ruling-details summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ruling-details summary svg{width:20px;height:20px;fill:currentColor}
+.ruling-details[open] .rulings-grid{margin-top:20px}
 .alt{background:var(--surface);border-block:1px solid var(--line)}
 .steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:16px;max-width:720px}
 .steps li{counter-increment:s;position:relative;padding-inline-start:60px}
@@ -206,20 +213,23 @@ footer{padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
     <h2><svg class="rulings-heading-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21h12v2H1zm4.7-10.9 4.4-4.4 4.2 4.2-4.4 4.4zm6.9-6.9L17 0l7 7-4.4 4.4zm-11 11 4.4-4.4 4.2 4.2-4.4 4.4zM10 12l2-2 9 9-2 2z"/></svg>أحكام صدرت لصالح مكتبنا</h2>
     <p class="lead">نماذج من الأحكام التي تولى مكتبنا الدفاع فيها.</p>
     <p class="ruling-summary">صدر حكم بـإلغاء الحكم الصادر بنفقة المتعة، في قضية أحوال شخصية تولى مكتبنا الدفاع فيها عن الزوج المطلق</p>
-    <div class="grid rulings-grid">
-      <figure class="ruling-document">
-        <a href="images/mutaa-ruling-page-1.jpg" target="_blank" rel="noopener" aria-label="فتح صورة الصفحة الأولى من الحكم">
-          <img src="images/mutaa-ruling-page-1.jpg" alt="الصفحة الأولى من حكم محكمة الاستئناف في دعوى نفقة المتعة" loading="lazy">
-        </a>
-        <figcaption>الصفحة الأولى من الحكم - اضغط على الصورة لعرضها بالحجم الكامل</figcaption>
-      </figure>
-      <figure class="ruling-document">
-        <a href="images/mutaa-ruling-page-2.jpg" target="_blank" rel="noopener" aria-label="فتح صورة الصفحة الثانية من الحكم">
-          <img src="images/mutaa-ruling-page-2.jpg" alt="الصفحة الثانية من حكم محكمة الاستئناف بإلغاء الحكم بنفقة المتعة" loading="lazy">
-        </a>
-        <figcaption>الصفحة الثانية من الحكم - اضغط على الصورة لعرضها بالحجم الكامل</figcaption>
-      </figure>
-    </div>
+    <details class="ruling-details">
+      <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5H3a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 12H3V7h18v10ZM8 9l4 3 4-3v2l-4 3-4-3V9Z"/></svg><span>عرض صور الحكم</span></summary>
+      <div class="grid rulings-grid">
+        <figure class="ruling-document">
+          <a href="images/mutaa-ruling-page-1.jpg" target="_blank" rel="noopener" aria-label="فتح صورة الصفحة الأولى من الحكم">
+            <img src="images/mutaa-ruling-page-1.jpg" alt="الصفحة الأولى من حكم محكمة الاستئناف في دعوى نفقة المتعة" loading="lazy">
+          </a>
+          <figcaption>الصفحة الأولى من الحكم - اضغط على الصورة لعرضها بالحجم الكامل</figcaption>
+        </figure>
+        <figure class="ruling-document">
+          <a href="images/mutaa-ruling-page-2.jpg" target="_blank" rel="noopener" aria-label="فتح صورة الصفحة الثانية من الحكم">
+            <img src="images/mutaa-ruling-page-2.jpg" alt="الصفحة الثانية من حكم محكمة الاستئناف بإلغاء الحكم بنفقة المتعة" loading="lazy">
+          </a>
+          <figcaption>الصفحة الثانية من الحكم - اضغط على الصورة لعرضها بالحجم الكامل</figcaption>
+        </figure>
+      </div>
+    </details>
   </div>
 </section>
 
