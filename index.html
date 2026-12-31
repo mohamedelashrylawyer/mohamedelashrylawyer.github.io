@@ -67,6 +67,7 @@ nav .brand{font-family:"Amiri",serif;font-size:22px;font-weight:700;text-decorat
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 nav a{text-decoration:none;font-size:15px;opacity:.88}
 nav a:hover{opacity:1;color:var(--gold-soft)}
+nav .nav-icon{width:17px;height:17px;fill:currentColor;vertical-align:-3px;margin-inline-end:5px}
 .hero{padding:64px 0 84px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
 .hero h1{font-family:"Amiri",serif;font-size:clamp(34px,6vw,60px);line-height:1.35;margin:0 0 18px;font-weight:700}
 .hero p{margin:0 0 28px;max-width:52ch;opacity:.9}
@@ -90,15 +91,13 @@ h2{font-family:"Amiri",serif;font-size:34px;margin:0 0 10px;line-height:1.4}
 .card p{margin:0;color:var(--muted);font-size:16px}
 a.card{display:block;text-decoration:none;transition:transform .2s,border-color .2s}
 a.card:hover{transform:translateY(-3px);border-color:var(--gold)}
-.portfolio-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.portfolio-card{border-inline-start:0;border-block-start:4px solid var(--gold);overflow:hidden;padding:0}
-.portfolio-card .portfolio-preview{min-height:170px;display:grid;place-items:center;padding:24px;background:linear-gradient(135deg,var(--navy),#2b3a61);color:var(--navy-ink);text-align:center}
-.portfolio-card .portfolio-preview strong{display:block;font-family:"Amiri",serif;font-size:27px;line-height:1.4}
-.portfolio-card .portfolio-preview span{display:block;margin-top:8px;color:var(--gold-soft);font-size:14px}
-.portfolio-card .portfolio-body{padding:22px 24px}
-.portfolio-card .portfolio-type{display:inline-block;margin-bottom:8px;color:var(--gold);font-size:14px;font-weight:800}
-.portfolio-card h3{margin:0 0 8px}
-.portfolio-card p{margin:0}
+.rulings-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.rulings-heading-icon{width:30px;height:30px;fill:var(--gold);vertical-align:-4px;margin-inline-end:8px}
+.ruling-document{margin:0;background:var(--surface);border:1px solid var(--line);padding:14px;text-align:center}
+.ruling-document a{display:block;background:var(--bg)}
+.ruling-document img{display:block;width:100%;height:520px;object-fit:contain}
+.ruling-document figcaption{padding:12px 4px 2px;color:var(--muted);font-size:14px}
+.ruling-summary{max-width:760px;padding:22px 24px;border-inline-start:4px solid var(--gold);background:var(--surface);font-size:19px;font-weight:700}
 .alt{background:var(--surface);border-block:1px solid var(--line)}
 .steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:16px;max-width:720px}
 .steps li{counter-increment:s;position:relative;padding-inline-start:60px}
@@ -159,7 +158,7 @@ footer{padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
       <ul>
         <li><a href="#about">نبذة عنا</a></li>
         <li><a href="#services">الخدمات</a></li>
-        <li><a href="#portfolio">أعمالنا</a></li>
+        <li><a href="#rulings"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3 17.7 9.3 19.1 7.9 16.1 4.9l1.4-1.4-1.4-1.4-1.4 1.4-3 3 1.4 1.4 1.6-1.6ZM4.2 15.4l5.7-5.7 4.4 4.4-5.7 5.7-4.4-4.4Zm12.2-3.5-1.4 1.4-1.2-1.2-5.7 5.7 1.2 1.2-1.4 1.4-2.7-2.7-2.7 2.7L1.1 19 14 6.1l1.4 1.4-2.7 2.7 1.2 1.2 1.1-1.1 1.4 1.4Z"/></svg>أحكام لصالح المكتب</a></li>
         <li><a href="#process">آلية العمل</a></li>
         <li><a href="#contact">تواصل معنا</a></li>
       </ul>
@@ -202,41 +201,24 @@ footer{padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
   </div>
 </section>
 
-<section id="portfolio" class="alt">
+<section id="rulings" class="alt">
   <div class="wrap">
-    <h2>أعمالنا القانونية</h2>
-    <p class="lead">نماذج تعريفية تعكس طبيعة القضايا والخدمات التي يتولى المكتب متابعتها.</p>
-    <div class="grid portfolio-grid">
-      <article class="card portfolio-card">
-        <div class="portfolio-preview">
-          <div><strong>حصر ومتابعة دعوى تعويض</strong><span>قضية مدنية تجريبية</span></div>
-        </div>
-        <div class="portfolio-body">
-          <span class="portfolio-type">التعويضات</span>
-          <h3>المطالبة بتعويض الضرر المادي</h3>
-          <p>إعداد المستندات، وشرح موقف الطرفين، وإدارة مراحل التقاضي والمتابعة حتى النتيجة النهائية.</p>
-        </div>
-      </article>
-      <article class="card portfolio-card">
-        <div class="portfolio-preview">
-          <div><strong>صياغة عقد حماية الحقوق</strong><span>عمل تعاقدي تجريبي</span></div>
-        </div>
-        <div class="portfolio-body">
-          <span class="portfolio-type">العقود</span>
-          <h3>مراجعة وصياغة عقد تجاري</h3>
-          <p>تحديد الالتزامات والضمانات وآلية سداد المقابل وحل النزاعات بصورة واضحة ومتوازنة.</p>
-        </div>
-      </article>
-      <article class="card portfolio-card">
-        <div class="portfolio-preview">
-          <div><strong>تحصيل مستحقات وتوثيق المطالبة</strong><span>إجراء قضائي تجريبي</span></div>
-        </div>
-        <div class="portfolio-body">
-          <span class="portfolio-type">الديون والمطالبات</span>
-          <h3>متابعة مطالبة مالية</h3>
-          <p>جمع مستندات المديونية، وإصدار الإنذارات اللازمة، ورفع الدعوى ومتابعتها أمام الجهات المختصة.</p>
-        </div>
-      </article>
+    <h2><svg class="rulings-heading-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 21h12v2H1zm4.7-10.9 4.4-4.4 4.2 4.2-4.4 4.4zm6.9-6.9L17 0l7 7-4.4 4.4zm-11 11 4.4-4.4 4.2 4.2-4.4 4.4zM10 12l2-2 9 9-2 2z"/></svg>أحكام صدرت لصالح مكتبنا</h2>
+    <p class="lead">نماذج من الأحكام التي تولى مكتبنا الدفاع فيها.</p>
+    <p class="ruling-summary">صدر حكم بـإلغاء الحكم الصادر بنفقة المتعة، في قضية أحوال شخصية تولى مكتبنا الدفاع فيها عن الزوج المطلق</p>
+    <div class="grid rulings-grid">
+      <figure class="ruling-document">
+        <a href="images/mutaa-ruling-page-1.jpg" target="_blank" rel="noopener" aria-label="فتح صورة الصفحة الأولى من الحكم">
+          <img src="images/mutaa-ruling-page-1.jpg" alt="الصفحة الأولى من حكم محكمة الاستئناف في دعوى نفقة المتعة" loading="lazy">
+        </a>
+        <figcaption>الصفحة الأولى من الحكم - اضغط على الصورة لعرضها بالحجم الكامل</figcaption>
+      </figure>
+      <figure class="ruling-document">
+        <a href="images/mutaa-ruling-page-2.jpg" target="_blank" rel="noopener" aria-label="فتح صورة الصفحة الثانية من الحكم">
+          <img src="images/mutaa-ruling-page-2.jpg" alt="الصفحة الثانية من حكم محكمة الاستئناف بإلغاء الحكم بنفقة المتعة" loading="lazy">
+        </a>
+        <figcaption>الصفحة الثانية من الحكم - اضغط على الصورة لعرضها بالحجم الكامل</figcaption>
+      </figure>
     </div>
   </div>
 </section>
